@@ -42,6 +42,21 @@ benchmark -> why-why -> swot -> design -> build -> verify -> review
 
 Stages are tools, not ceremony: a few-line fix needs only build and verify. A failed check feeds the next design; two returns at the same place open `craft-stuck`. The skills refer to each other by name. Where they speak of handing work to a sub-agent, that is optional: if your harness has none, do the same steps yourself.
 
+## Questions and answers
+
+**Who is it for?**
+Someone who asks an AI coding agent to make something (a feature, a tool, a sound, a picture, a piece of writing, a research approach) and wants it to check real examples first and to verify the result, instead of making one pass.
+
+**What do I need first, and what does it cost?**
+A tool that reads SKILL.md files. Tested in Claude Code; other tools in the table are format-supported (paths checked against their docs). The skills are plain text: the repository has no scripts. No paid service besides the agent tool you already use. MIT-licensed.
+
+**How is it different from nearby tools?**
+- obra/superpowers describes a software-development workflow (design, plan, test-first, a sub-agent per task). craft is not tied to software: the same stages are written for a sound, a picture or a text as well.
+- mattpocock/skills is a set of skills "to do real engineering". craft's stages (benchmark, why-why, swot, design, build, verify, review, stuck) are not limited to engineering.
+
+**What does a session look like?**
+You ask: "I want to rebuild this tool; where do I start?" The agent opens `craft` and picks stages by the size of the job: a few-line fix uses build and verify only; adding one part uses benchmark (reusing earlier notes), design, build, verify; a new or rebuilt thing uses all stages.
+
 ## License
 
 MIT. See `LICENSE`. No third-party text is included.
@@ -51,3 +66,10 @@ MIT. See `LICENSE`. No third-party text is included.
 ## 日本語
 
 エージェント用のスキル集（Agent Skills 形式。Claude Code、Codex、Gemini CLI などで使えます）。何かを作る仕事を、段（本物を集める、根を割る、空きを見つける、決める、作る、確かめる、出す、詰まった時）に分けて、各段の要点とよくある外れを短くまとめています。`skills/` の中身を、お使いの道具のスキルの置き場に写して（または symlink して）使います。入口は `craft` です。仕事の大きさに合わせて、使う段を減らしてください。MIT ライセンス。
+
+### よくある質問
+
+- **誰のための物?** AI のコーディング・エージェントに何かを作らせる人（機能、道具、音、絵、文章、調べ方）。作る前に本物の例を調べ、作った後に確かめさせたい人。
+- **前もって要る物、お金は?** SKILL.md を読む道具（Claude Code、Codex CLI、Gemini CLI など）。この倉は文章だけで、スクリプトも有料サービスもありません。MIT ライセンス。お使いの AI の利用料は、この倉の外です。
+- **似た物との違いは?** obra/superpowers はソフトウェア開発の手順（設計、計画、試験先行、仕事ごとの子エージェント）を書いています。craft は、音や絵や文章にも同じ段を使えるように書いてあります。
+- **例:** 「この道具を作り直したい、どこから?」と頼むと、仕事の大きさで段を選びます。数行の直しは build と verify だけ、部品を一つ足すなら benchmark（前の調べを引く）、design、build、verify、新しく作る・作り直すなら全部の段。
