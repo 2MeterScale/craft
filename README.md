@@ -6,6 +6,8 @@ Nine agent skills (SKILL.md, the open Agent Skills format) for making things wel
 
 Each skill is a folder with a `SKILL.md` (standard frontmatter: `name`, `description`, `license`, `compatibility`, `metadata`). Copy or symlink the folders into the skills directory of your harness. Keep the real files in one place and link to them.
 
+Tested in Claude Code. The other tools in this table read the same format; their paths were checked against each tool's docs, not run.
+
 | Harness | Project | User |
 |---|---|---|
 | Claude Code | `.claude/skills/` | `~/.claude/skills/` |
