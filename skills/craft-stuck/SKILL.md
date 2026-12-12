@@ -2,7 +2,7 @@
 name: craft-stuck
 description: 'Use when a piece of making has come back twice without getting better, when swapping agents or using a stronger model does not help, when changes move numbers but no longer reach the eye or ear, when each failed round adds a new rule or prohibition, when work feels like going in circles or overfitting or dogma, or when a job, branch or agent that no longer serves the goal is still running. 詰まった、迷走、過学習、教条、視野狭窄、二度戻った、終わらない仕事を止める時。'
 license: MIT
-compatibility: Plain text instructions; any agent that can read files. Sub-agents, if available, are optional (see craft/references/harnesses.md).
+compatibility: Plain text instructions; any agent that can read files. Sub-agents, if available, are optional (see references/harnesses.md in the craft skill folder).
 metadata:
   family: craft
   language: ja (body), en+ja (triggers)
@@ -45,7 +45,7 @@ metadata:
 
 - 焦げた印: 二度戻って進まない。目的が変わって要らない。原因の無い待ち。確かめる物が無いまま走っている。誰も結果を読まない。
 - その場で止めて、機械と作業場を空ける。止めた後、残り物（回りっぱなしの処理）が無いかを見る。
-- 捨てる前に一つ見る。まだ残していない学び（帳面の札、押していない仕事）は無いか。捨てるのは焦げた皿で、覚えた事ではない。
+- 捨てる前に一つ見る。まだ残していない学び（帳面に書いていない学び、共有先へまだ送っていない仕事）は無いか。捨てるのは焦げた皿で、覚えた事ではない。
 - 止めるのと消すのは別。止めるのは戻せるが、消すのは戻せない。消す事、相手の物に触る事は、確かめてから。
 
 ## 頭を柔らかく

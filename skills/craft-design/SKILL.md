@@ -2,7 +2,7 @@
 name: craft-design
 description: 'Use after the problem is understood and before building, when deciding how something should work (a fix, a rule, a structure, an architecture, a mechanic), when about to write a prohibition or threshold ("only where", "never below", "closed"), when earlier decisions on the topic may exist or now look wrong, or when about to hand the user a list of options instead of a choice. 設計する、決める、方針を一つに絞る、前の決めを集める、禁止を書きそうな時、選択肢を並べて投げそうな時。'
 license: MIT
-compatibility: Plain text instructions; any agent that can read files. Sub-agents, if available, are optional (see craft/references/harnesses.md).
+compatibility: Plain text instructions; any agent that can read files. Sub-agents, if available, are optional (see references/harnesses.md in the craft skill folder).
 metadata:
   family: craft
   language: ja (body), en+ja (triggers)

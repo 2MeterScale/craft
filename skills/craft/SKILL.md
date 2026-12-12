@@ -2,7 +2,7 @@
 name: craft
 description: 'Use when starting a non-trivial make or remake (a feature, a tool, a sound, a picture, a voice, a rule set, a piece of writing, a research approach) and unsure which stage comes next or how much process the job deserves. 作る仕事の入口: 新しく作る、作り直す、どの段から始めるか迷う、段取りを知りたい、作る時のワークフロー。Entry point to the craft-* stages: workflow, process, staging, what to do next.'
 license: MIT
-compatibility: Plain text instructions; any agent that can read files. Sub-agents, if available, are optional (see craft/references/harnesses.md).
+compatibility: Plain text instructions; any agent that can read files. Sub-agents, if available, are optional (see references/harnesses.md in the craft skill folder).
 metadata:
   family: craft
   language: ja (body), en+ja (triggers)
@@ -66,3 +66,4 @@ metadata:
 | 写し | 本物から測った値を、自分の作りに流して作った物。天井を測る道具 |
 | 名刺 | 見れば誰でも元が分かる型（手本の特徴的な部分） |
 | 依頼主 | 出来を最後に裁く人。自分の物を作る時は自分 |
+| 帳面 | 前に調べた事、決めた事、学びを書き留めた紙やファイル（メモ、ノート、記録）。無ければ作る |

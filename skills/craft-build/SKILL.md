@@ -2,7 +2,7 @@
 name: craft-build
 description: 'Use when writing or changing the code, score, asset, prompt or document that carries out a decided design, when adding one more kind of thing (an item, a creature, an instrument, a rule, a screen), when tempted to patch on top of something already slated for replacement, when a fix would slip around a gate, freeze, test or boundary, or when the toolkit lacks a needed part and a one-off would be quicker. 作る、実装する、足す、直す時。継ぎ足し、回り道、その場しのぎ、一回限りの道具を書きたくなった時。'
 license: MIT
-compatibility: Plain text instructions; any agent that can read files. Sub-agents, if available, are optional (see craft/references/harnesses.md).
+compatibility: Plain text instructions; any agent that can read files. Sub-agents, if available, are optional (see references/harnesses.md in the craft skill folder).
 metadata:
   family: craft
   language: ja (body), en+ja (triggers)

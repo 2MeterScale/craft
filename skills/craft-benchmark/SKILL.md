@@ -2,7 +2,7 @@
 name: craft-benchmark
 description: 'Use before making or remaking anything when no real examples, prior work or earlier notes have been looked at yet (a sound, picture, voice, motion, rule set, feature, tool or research approach), when a result looks or sounds fake, generic, toy-like or like the wrong thing (a howl heard as a siren), or when someone asks whether it was checked against the real thing. 本物と並べて確かめましたか、先行研究は、手本は、それらしくない、安っぽい、偽物っぽい時に、作る前に本物を集める。Keywords: benchmark, prior art, reference, competitive analysis.'
 license: MIT
-compatibility: Plain text instructions; any agent that can read files. Sub-agents, if available, are optional (see craft/references/harnesses.md).
+compatibility: Plain text instructions; any agent that can read files. Sub-agents, if available, are optional (see references/harnesses.md in the craft skill folder).
 metadata:
   family: craft
   language: ja (body), en+ja (triggers)

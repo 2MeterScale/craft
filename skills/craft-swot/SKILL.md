@@ -2,7 +2,7 @@
 name: craft-swot
 description: 'Use after gathering references and before deciding WHAT to make or where to stand (not how to build it), when a plan feels like "a slightly better version of what already exists", or when asked for SWOT, strengths and weaknesses, differentiation, positioning, or where the open space is. 強み弱み、勝ち筋、立ち位置、差別化、空いている所、何に賭けるかを決める時。'
 license: MIT
-compatibility: Plain text instructions; any agent that can read files. Sub-agents, if available, are optional (see craft/references/harnesses.md).
+compatibility: Plain text instructions; any agent that can read files. Sub-agents, if available, are optional (see references/harnesses.md in the craft skill folder).
 metadata:
   family: craft
   language: ja (body), en+ja (triggers)

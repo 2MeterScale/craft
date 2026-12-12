@@ -2,7 +2,7 @@
 name: craft-review
 description: 'Use before presenting finished work to the user or anyone else, when receiving work back from a sub-agent or collaborator (especially a bare "done" or "all tests pass"), when writing up an analysis, listening or research report, or when reporting a found bug, gap or mistake. 出す前の自己点検、受け取る時の読み方、報告の書き方、不具合の報告、レビュー、「できました」だけが戻った時。'
 license: MIT
-compatibility: Plain text instructions; any agent that can read files. Sub-agents, if available, are optional (see craft/references/harnesses.md).
+compatibility: Plain text instructions; any agent that can read files. Sub-agents, if available, are optional (see references/harnesses.md in the craft skill folder).
 metadata:
   family: craft
   language: ja (body), en+ja (triggers)
