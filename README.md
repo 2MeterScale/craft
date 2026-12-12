@@ -1,15 +1,22 @@
 # craft
 
-A set of Claude Code skills for making things well: a feature, a tool, a sound, a picture, a piece of writing, a research approach. Each skill is one stage of making, with a short list of common failure modes. The skill text is written in Japanese; the frontmatter descriptions (which decide when a skill loads) are in English.
+Nine agent skills (SKILL.md, the open Agent Skills format) for making things well: a feature, a tool, a sound, a picture, a piece of writing, a research approach. Each skill is one stage of making, with a short list of common failure modes. The skill text is written in Japanese; the frontmatter descriptions (which decide when a skill loads) are in English.
 
 ## Install
 
-```sh
-git clone <this repo> craft
-cp -R craft/skills/* ~/.claude/skills/
-```
+Each skill is a folder with a `SKILL.md` (standard frontmatter: `name`, `description`, `license`, `compatibility`, `metadata`). Copy or symlink the folders into the skills directory of your harness. Keep the real files in one place and link to them.
 
-Each folder under `skills/` is one skill (`SKILL.md` with `name` and `description` frontmatter).
+| Harness | Project | User |
+|---|---|---|
+| Claude Code | `.claude/skills/` | `~/.claude/skills/` |
+| Codex CLI | `.agents/skills/` | `~/.agents/skills/` |
+| Gemini CLI | `.gemini/skills/` or `.agents/skills/` | `~/.gemini/skills/` or `~/.agents/skills/` |
+| OpenCode, Goose | `.agents/skills/` (also `.claude/skills/`) | `~/.agents/skills/` |
+| VS Code / Copilot | `.github/skills/` | `~/.copilot/skills/` |
+
+Example: `ln -s "$PWD"/skills/* ~/.claude/skills/`. If your harness has no skills, add one line to its always-on file (AGENTS.md or equivalent): "for making work, read `skills/craft/SKILL.md` first". Tool-by-tool differences (sub-agents, parallel work, model choice): `skills/craft/references/harnesses.md`.
+
+Start with `craft`; it points to the others and has a glossary of the few field terms. Install all nine together, because they refer to each other by name.
 
 ## Skills
 
@@ -33,7 +40,7 @@ benchmark -> why-why -> swot -> design -> build -> verify -> review
      +---------- stuck (any stage) -----------+
 ```
 
-Stages are tools, not ceremony: a few-line fix needs only build and verify. A failed check feeds the next design; two returns at the same place open `craft-stuck`. The skills refer to each other by name, to `kitchen-brigade` (separate package) for handing work to subagents, and optionally to some `superpowers` skills if installed.
+Stages are tools, not ceremony: a few-line fix needs only build and verify. A failed check feeds the next design; two returns at the same place open `craft-stuck`. The skills refer to each other by name. Where they speak of handing work to a sub-agent, that is optional: if your harness has none, do the same steps yourself.
 
 ## License
 
@@ -43,4 +50,4 @@ MIT. See `LICENSE`. No third-party text is included.
 
 ## 日本語
 
-Claude Code 用のスキル集。何かを作る仕事を、段（本物を集める、根を割る、空きを見つける、決める、作る、確かめる、出す、詰まった時）に分けて、各段の要点とよくある外れを短くまとめています。`skills/` の中身を `~/.claude/skills/` に写して使います。仕事の大きさに合わせて、使う段を減らしてください。MIT ライセンス。
+エージェント用のスキル集（Agent Skills 形式。Claude Code、Codex、Gemini CLI などで使えます）。何かを作る仕事を、段（本物を集める、根を割る、空きを見つける、決める、作る、確かめる、出す、詰まった時）に分けて、各段の要点とよくある外れを短くまとめています。`skills/` の中身を、お使いの道具のスキルの置き場に写して（または symlink して）使います。入口は `craft` です。仕事の大きさに合わせて、使う段を減らしてください。MIT ライセンス。

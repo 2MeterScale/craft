@@ -1,6 +1,11 @@
 ---
 name: craft-build
-description: Use when writing or changing the code, score, asset, prompt or document that carries out a decided design, when adding one more kind of thing (an item, a creature, an instrument, a rule, a screen), when tempted to patch on top of something already slated for replacement, when a fix would slip around a gate, freeze, test or boundary, or when the toolkit lacks a needed part and a one-off would be quicker.
+description: 'Use when writing or changing the code, score, asset, prompt or document that carries out a decided design, when adding one more kind of thing (an item, a creature, an instrument, a rule, a screen), when tempted to patch on top of something already slated for replacement, when a fix would slip around a gate, freeze, test or boundary, or when the toolkit lacks a needed part and a one-off would be quicker. 作る、実装する、足す、直す時。継ぎ足し、回り道、その場しのぎ、一回限りの道具を書きたくなった時。'
+license: MIT
+compatibility: Plain text instructions; any agent that can read files. Sub-agents, if available, are optional (see craft/references/harnesses.md).
+metadata:
+  family: craft
+  language: ja (body), en+ja (triggers)
 ---
 
 # 作る: 直しやすく、足しやすく
@@ -58,7 +63,7 @@ description: Use when writing or changing the code, score, asset, prompt or docu
 - 試験は本当に要る物だけ。たまたまの数を守る試験は、目的と関係の無い所で仕事を止める。約束を守る試験と分け、後者は約束の形に書き直す。
 - 作る回に、言われていない縛り（「ここは変えない」「〜だけ」）を足さない。固定するのは測る回だけ。比べるために固定するなら、自由な回を横に置く。
 
-## 役に渡す時（組み方は kitchen-brigade）
+## 役に渡す時（役を立てられなければ、同じ事を自分に課す。組み方は役を組む手引きがあればそれ）
 
 - 渡す文には、目的、決めた設計の在りか、任せる範囲、触らない所、止める条件（「X が出来なければ止めて、なぜかを言う」）。
 - やり方の細部は役に任せる。禁止の表ではなく的を渡す。

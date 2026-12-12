@@ -1,6 +1,11 @@
 ---
 name: craft-stuck
-description: Use when a piece of making has come back twice without getting better, when swapping agents or using a stronger model does not help, when changes move numbers but no longer reach the eye or ear, when each failed round adds a new rule or prohibition, when work feels like 迷走, 過学習, 教条, 視野狭窄, or when a job, branch or agent that no longer serves the goal is still running.
+description: 'Use when a piece of making has come back twice without getting better, when swapping agents or using a stronger model does not help, when changes move numbers but no longer reach the eye or ear, when each failed round adds a new rule or prohibition, when work feels like going in circles or overfitting or dogma, or when a job, branch or agent that no longer serves the goal is still running. 詰まった、迷走、過学習、教条、視野狭窄、二度戻った、終わらない仕事を止める時。'
+license: MIT
+compatibility: Plain text instructions; any agent that can read files. Sub-agents, if available, are optional (see craft/references/harnesses.md).
+metadata:
+  family: craft
+  language: ja (body), en+ja (triggers)
 ---
 
 # 詰まった時

@@ -1,6 +1,11 @@
 ---
 name: craft-verify
-description: Use after making a change, to judge whether the decided design or fix actually worked - when tests are green but the result still looks or sounds wrong, when a machine score (similarity, realness, z, a judge model, lint) is the only evidence, or when only one layer or one still frame was checked.
+description: 'Use after making a change, to judge whether the decided design or fix actually worked: when tests are green but the result still looks or sounds wrong, when a machine score (similarity, realness, z, a judge model, lint) is the only evidence, or when only one layer or one still frame was checked. 確かめる、検証、効いたか見る、全部緑なのに変、機械の点数だけ、止め絵だけ、天井を測る時。'
+license: MIT
+compatibility: Plain text instructions; any agent that can read files. Sub-agents, if available, are optional (see craft/references/harnesses.md).
+metadata:
+  family: craft
+  language: ja (body), en+ja (triggers)
 ---
 
 # 確かめる: 決めた事が本当に効いたか

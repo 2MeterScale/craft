@@ -1,6 +1,11 @@
 ---
 name: craft-why-why
-description: Use when something falls short and the cause is unknown or disputed, when a fix keeps going after the first plausible cause, when several parts could be to blame (body vs control, material vs structure, timbre vs playing, data vs model), or when the user says "the X looks wrong" and it is unclear which X. Keywords - なぜなぜ分析, 5 whys, root cause, 原因, 根.
+description: 'Use when something falls short and the cause is unknown or disputed, when a fix keeps going after the first plausible cause, when several parts could be to blame (body vs control, material vs structure, timbre vs playing, data vs model), or when someone says "the X looks wrong" and it is unclear which X. なぜなぜ分析、原因、根、5 whys、root cause analysis、原因が分からない、それらしい原因で直し続けている時。'
+license: MIT
+compatibility: Plain text instructions; any agent that can read files. Sub-agents, if available, are optional (see craft/references/harnesses.md).
+metadata:
+  family: craft
+  language: ja (body), en+ja (triggers)
 ---
 
 # なぜなぜ: 根を割る

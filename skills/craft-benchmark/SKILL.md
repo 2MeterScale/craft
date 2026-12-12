@@ -1,6 +1,11 @@
 ---
 name: craft-benchmark
-description: Use before making or remaking anything when no real examples, prior work or earlier notes have been looked at yet - a sound, picture, voice, motion, world rule, feature, tool or research approach - when a result looks or sounds fake, generic, toy-like or like the wrong thing (a howl heard as a siren), or when someone asks 「本物と並べて確かめましたか」 or 先行研究は.
+description: 'Use before making or remaking anything when no real examples, prior work or earlier notes have been looked at yet (a sound, picture, voice, motion, rule set, feature, tool or research approach), when a result looks or sounds fake, generic, toy-like or like the wrong thing (a howl heard as a siren), or when someone asks whether it was checked against the real thing. 本物と並べて確かめましたか、先行研究は、手本は、それらしくない、安っぽい、偽物っぽい時に、作る前に本物を集める。Keywords: benchmark, prior art, reference, competitive analysis.'
+license: MIT
+compatibility: Plain text instructions; any agent that can read files. Sub-agents, if available, are optional (see craft/references/harnesses.md).
+metadata:
+  family: craft
+  language: ja (body), en+ja (triggers)
 ---
 
 # ベンチマーク: 始める前に本物を集める
@@ -51,7 +56,7 @@ description: Use before making or remaking anything when no real examples, prior
 - 作品に入れるかは、持ち主が決める別の話。
 - 外で探す時、自分のプロジェクトや人の名前を検索の言葉に入れない。
 
-## 役に渡す時（組み方は kitchen-brigade）
+## 役に渡す時（役を立てられなければ、同じ事を自分に課す。組み方は役を組む手引きがあればそれ）
 
 - 渡す文の最初の段に「作る前に本物を調べ、手がかりを書き出す」を書く。書き落とすと、役は調べずに作る。
 - 報告にも「何を見て、何を手がかりと読んだか」を書かせる。
